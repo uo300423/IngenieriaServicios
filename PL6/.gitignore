@@ -1,0 +1,4 @@
+data/
+*.key
+serviceAccount.json
+__pycache__/
